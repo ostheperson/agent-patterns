@@ -1,0 +1,61 @@
+debug 2026/03/03 09:02:39 DEBUG: Event: <nil>
+debug 2026/03/03 09:03:01 DEBUG: Event: <nil>
+debug 2026/03/03 09:03:16 DEBUG: Event: <nil>
+debug 2026/03/03 09:11:28 Starting the web server: &{port:8080 writeTimeout:15000000000 readTimeout:15000000000 idleTimeout:60000000000 shutdownTimeout:15000000000 otelToCloud:false}
+debug 2026/03/03 09:11:28 
+debug 2026/03/03 09:11:28 Web servers starts on http://localhost:8080
+debug 2026/03/03 09:11:28        api:  you can access API using http://localhost:8080/api
+debug 2026/03/03 09:11:28        api:      for instance: http://localhost:8080/api/list-apps
+debug 2026/03/03 09:11:28        webui:  you can access API using http://localhost:8080/ui/
+debug 2026/03/03 09:11:28 
+debug 2026/03/03 09:12:43 Starting the web server: &{port:8080 writeTimeout:15000000000 readTimeout:15000000000 idleTimeout:60000000000 shutdownTimeout:15000000000 otelToCloud:false}
+debug 2026/03/03 09:12:43 
+debug 2026/03/03 09:12:43 Web servers starts on http://localhost:8080
+debug 2026/03/03 09:12:43        api:  you can access API using http://localhost:8080/api
+debug 2026/03/03 09:12:43        api:      for instance: http://localhost:8080/api/list-apps
+debug 2026/03/03 09:12:43        webui:  you can access API using http://localhost:8080/ui/
+debug 2026/03/03 09:12:43 
+debug 2026/03/03 09:12:49 GET / 21.022µs
+debug 2026/03/03 09:12:49 GET /ui/ 4.539572ms
+debug 2026/03/03 09:12:49 GET /ui/chunk-2WH2EVR6.js 109.302µs
+debug 2026/03/03 09:12:49 GET /ui/polyfills-B6TNHZQ6.js 286.77µs
+debug 2026/03/03 09:12:49 GET /ui/styles-SCBTF4PF.css 260.858µs
+debug 2026/03/03 09:12:49 GET /ui/main-HDDXSTNP.js 7.349096ms
+debug 2026/03/03 09:12:50 GET /ui/assets/config/runtime-config.json 55.175µs
+debug 2026/03/03 09:12:50 GET /api/list-apps?relative_path=./ 22.07µs
+debug 2026/03/03 09:12:50 GET /ui/assets/ADK-512-color.svg 97.569µs
+debug 2026/03/03 09:12:50 GET /api/builder/app/aws_auditor?ts=1772525570155 20.114µs
+debug 2026/03/03 09:12:50 POST /api/apps/aws_auditor/users/user/sessions 568.303µs
+debug 2026/03/03 09:12:50 GET /api/apps/aws_auditor/users/user/sessions/7f7f3266-099a-4205-9eae-44b5602e7d15 65.861µs
+debug 2026/03/03 09:12:50 GET /api/debug/trace/session/7f7f3266-099a-4205-9eae-44b5602e7d15 100.642µs
+debug 2026/03/03 09:12:50 GET /api/apps/aws_auditor/users/user/sessions 74.032µs
+debug 2026/03/03 09:12:50 GET /api/apps/aws_auditor/eval_sets 27.657µs
+debug 2026/03/03 09:12:50 GET /api/apps/aws_auditor/eval_results 23.048µs
+debug 2026/03/03 09:12:50 GET /api/apps/aws_auditor/users/user/sessions 99.035µs
+debug 2026/03/03 09:12:50 GET /ui/adk_favicon.svg 136.052µs
+debug 2026/03/03 09:13:03 POST /api/run_sse 4.232412596s
+debug 2026/03/03 09:13:03 GET /api/debug/trace/session/7f7f3266-099a-4205-9eae-44b5602e7d15 77.105µs
+debug 2026/03/03 09:13:15 POST /api/run_sse 2.952266199s
+debug 2026/03/03 09:13:15 GET /api/debug/trace/session/7f7f3266-099a-4205-9eae-44b5602e7d15 62.439µs
+debug 2026/03/03 09:13:41 GET /api/debug/trace/806bb6e9-f1f6-43a6-ad34-ad80dee98b43 46.724µs
+debug 2026/03/03 09:13:41 GET /api/apps/aws_auditor/users/user/sessions/7f7f3266-099a-4205-9eae-44b5602e7d15/events/806bb6e9-f1f6-43a6-ad34-ad80dee98b43/graph 156.864µs
+debug 2026/03/03 09:15:34 POST /api/run_sse 4.277761534s
+debug 2026/03/03 09:15:34 GET /api/debug/trace/session/7f7f3266-099a-4205-9eae-44b5602e7d15 97.709µs
+debug 2026/03/03 09:16:02 POST /api/run_sse 2.512176674s
+debug 2026/03/03 09:16:02 GET /api/debug/trace/session/7f7f3266-099a-4205-9eae-44b5602e7d15 75.359µs
+debug 2026/03/03 09:16:16 GET /api/debug/trace/2e526e06-166e-472f-802a-efefba8b4020 52.521µs
+debug 2026/03/03 09:16:16 GET /api/apps/aws_auditor/users/user/sessions/7f7f3266-099a-4205-9eae-44b5602e7d15/events/2e526e06-166e-472f-802a-efefba8b4020/graph 113.563µs
+debug 2026/03/03 09:16:21 GET /api/debug/trace/806bb6e9-f1f6-43a6-ad34-ad80dee98b43 84.788µs
+debug 2026/03/03 09:16:21 GET /api/apps/aws_auditor/users/user/sessions/7f7f3266-099a-4205-9eae-44b5602e7d15/events/806bb6e9-f1f6-43a6-ad34-ad80dee98b43/graph 146.319µs
+debug 2026/03/03 09:16:24 GET /api/debug/trace/c00db95c-c5a9-476b-b1fb-41c37dfec535 60.483µs
+debug 2026/03/03 09:16:24 GET /api/apps/aws_auditor/users/user/sessions/7f7f3266-099a-4205-9eae-44b5602e7d15/events/c00db95c-c5a9-476b-b1fb-41c37dfec535/graph 147.925µs
+debug 2026/03/03 09:16:26 GET /api/debug/trace/806bb6e9-f1f6-43a6-ad34-ad80dee98b43 61.53µs
+debug 2026/03/03 09:16:26 GET /api/apps/aws_auditor/users/user/sessions/7f7f3266-099a-4205-9eae-44b5602e7d15/events/806bb6e9-f1f6-43a6-ad34-ad80dee98b43/graph 145.899µs
+debug 2026/03/03 09:16:27 GET /api/debug/trace/b2ca44be-6bc4-4d99-9203-4c3b8616ce78 59.575µs
+debug 2026/03/03 09:16:27 GET /api/apps/aws_auditor/users/user/sessions/7f7f3266-099a-4205-9eae-44b5602e7d15/events/b2ca44be-6bc4-4d99-9203-4c3b8616ce78/graph 126.763µs
+debug 2026/03/03 09:16:27 GET /api/debug/trace/2e526e06-166e-472f-802a-efefba8b4020 77.734µs
+debug 2026/03/03 09:16:27 GET /api/apps/aws_auditor/users/user/sessions/7f7f3266-099a-4205-9eae-44b5602e7d15/events/2e526e06-166e-472f-802a-efefba8b4020/graph 111.328µs
+debug 2026/03/03 09:16:30 GET /api/debug/trace/806bb6e9-f1f6-43a6-ad34-ad80dee98b43 59.226µs
+debug 2026/03/03 09:16:30 GET /api/apps/aws_auditor/users/user/sessions/7f7f3266-099a-4205-9eae-44b5602e7d15/events/806bb6e9-f1f6-43a6-ad34-ad80dee98b43/graph 137.239µs
+debug 2026/03/03 09:16:48 POST /api/run_sse 992.95353ms
+debug 2026/03/03 09:16:48 GET /api/debug/trace/session/7f7f3266-099a-4205-9eae-44b5602e7d15 82.553µs
